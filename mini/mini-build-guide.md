@@ -41,7 +41,7 @@
 
 * Keyboard Quantizerにキーボードを接続する
 * Keyboard QuantizerをPCに差し込む
-* RPI-RP2ドライブが表示されたら[vial用ファームウェアのUF2ファイル](https://github.com/sekigon-gonnoc/keyboard-quantizer-doc/releases/download/mini-6/sekigon_keyboard_quantizer_mini_vial.uf2)を書き込む
+* RPI-RP2ドライブが表示されたら[vial用ファームウェアのUF2ファイル](https://github.com/sekigon-gonnoc/keyboard-quantizer-doc/releases/download/mini-7/sekigon_keyboard_quantizer_mini_vial.uf2)を書き込む
 * Keyboard Quantizer MiniのLEDが点灯するのを待つ
   * 初回書き込みは起動まで数十秒、そこからキー入力を認識できるようになるまで10秒くらいかかります
 * キーボードからキー入力できることを確認する
